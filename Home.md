@@ -1,3 +1,4 @@
+#Calorie Calculator Service
 This RESTful webservice calculates the BMR (basal metabolic rate) and the daily recommended calory intake using the Harris Benedict equation (see https://en.wikipedia.org/wiki/Harris%E2%80%93Benedict_equation).
 
 ##BMR
@@ -10,7 +11,7 @@ for women: BMR - 161
 ##Recommended daily intake
 Multiplies the obtained BMR value with a physical activity factor (PAL - factor). The PAL factor indicates how active a person is.
 
-#How to invoke
+##How to invoke
 All listed url parameters are mandatory; if one is missing a *400 - Bad request* is returned.  
 
 ```GET /harris-benedict/bmr?sex=f&weight=60&height=160&age=66 ```  
